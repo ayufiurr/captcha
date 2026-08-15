@@ -15,8 +15,8 @@ import json
 import hashlib 
 
 
-TOKEN = "8716153567:AAGJDbpbVKbZW1MxAa6ujXaIsD2FfCi1sDQ"  
-ADMIN_ID = 832696725 
+TOKEN = "3214"  
+ADMIN_ID = 23522434
 
 db = sqlite3.connect('captcha_bot.db', check_same_thread=False)
 cursor = db.cursor() 
