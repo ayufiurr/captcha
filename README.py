@@ -1,6 +1,6 @@
 # captcha
 Telegram бот с генерацией капчи и ссылок для защиты от спама
-# coded by fiurr 
+# coded by programmer
 import os
 import random
 import string
